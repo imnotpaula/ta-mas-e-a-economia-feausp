@@ -80,6 +80,28 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-setima-edicao .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-setima-edicao'] = new List('listing-setima-edicao', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-Sexta-edicao .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -402,6 +424,128 @@ window.Quarto = {
 </header>
 
 
+<div id="listing-setima-edicao" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797013216940" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1665">
+<div class="thumbnail"><a href="../Newsletter/Estilo21.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../Newsletter/Estilo21.html" class="no-external-icon">Assinaturas esquecidas: o custo para cancelar uma subscrição</a>
+</h3>
+<div class="listing-description">
+<a href="../Newsletter/Estilo21.html" class="no-external-icon">
+<p>A renovação automática mantém despesas no orçamento. O tempo e o esforço para cancelar ajudam a explicar por que algumas cobranças persistem.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../Newsletter/Estilo21.html" class="no-external-icon">
+<div class="listing-date">
+11/12/2026
+</div>
+<div class="listing-author">
+Ana Clara Bortolon, 4º semestre de Finanças e Negócios, e Marcela Marques, 6º semestre de Finanças e Negócios
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797013163648" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2273">
+<div class="thumbnail"><a href="../Newsletter/Estilo22.html" class="no-external-icon">
+
+<p class="card-img-top"><img loading='lazy' src="images\fotoestilo22.png" alt="Brasil: população atendida hoje e meta do Marco Legal"  class="thumbnail-image card-img"/></p>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../Newsletter/Estilo22.html" class="no-external-icon">Por que não dá para escolher o serviço de água e esgoto?</a>
+</h3>
+<div class="listing-description">
+<a href="../Newsletter/Estilo22.html" class="no-external-icon">
+<p>Privatizada ou não, a Sabesp continua sendo a única opção na torneira de milhões de paulistas, e é a regulação que decide se esse monopólio trabalha a favor do consumidor.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../Newsletter/Estilo22.html" class="no-external-icon">
+<div class="listing-date">
+11/12/2026
+</div>
+<div class="listing-author">
+Luiz Gustavo Neri e João Pedro Amaral Araujo, 6° semestre de Ciências Econômicas
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797013104921" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1995">
+<div class="thumbnail"><a href="../Newsletter/Estilo23.html" class="no-external-icon">
+
+<p class="card-img-top"><img loading='lazy' src="images\Grafico_PTF_2023_Luiz_Patricia.png" alt="Produtividade Total dos Fatores"  class="thumbnail-image card-img"/></p>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../Newsletter/Estilo23.html" class="no-external-icon">Quem é o responsável pela baixa produtividade brasileira?</a>
+</h3>
+<div class="listing-description">
+<a href="../Newsletter/Estilo23.html" class="no-external-icon">
+<p>O brasileiro trabalha mais horas que os americanos e alemães, mas a produtividade depende de fatores estruturais, e não da jornada trabalhista.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../Newsletter/Estilo23.html" class="no-external-icon">
+<div class="listing-date">
+11/12/2026
+</div>
+<div class="listing-author">
+Luiz Henrique Alves do Nascimento - 8° semestre de Ciências Econômicas; Patrícia Lutaif - 6° semestre de Ciência Econômicas
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797012826817" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1785">
+<div class="thumbnail"><a href="../Newsletter/Estilo24.html" class="no-external-icon">
+
+<p class="card-img-top"><img loading='lazy' src="images\fotoestilo24.png"  class="thumbnail-image card-img"/></p>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../Newsletter/Estilo24.html" class="no-external-icon">Ajuste fiscal: o preço de colocar as contas em ordem.</a>
+</h3>
+<div class="listing-description">
+<a href="../Newsletter/Estilo24.html" class="no-external-icon">
+<p>Novo pacote amplia instrumentos para controlar despesas e receitas, mas reacende o debate sobre dívida pública, juros e espaço para financiar políticas públicas.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../Newsletter/Estilo24.html" class="no-external-icon">
+<div class="listing-date">
+11/12/2026
+</div>
+<div class="listing-author">
+Raphaela Minhoto Cunha, 4° semestre de Finanças e Negócios, e Benedito Moreno Nogueira Junior, 2° semestre de Economia
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">Sem itens correspondentes</div>
+</div>
+<p>::::</p>
+<section id="sétima-edição" class="level2 edicao-container" style="background-color: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 5px solid #1a365d; margin-bottom: 50px;">
+<h2 class="anchored" data-anchor-id="sétima-edição">Sétima Edição</h2>
+<p><strong>Responsáveis pela editoração:</strong> Paula Leandra, Ester Maria, Isabela Maísa e Luise Homobono | <em>Publicado em novembro de 2026</em></p>
+<hr>
+<div id="setima-edicao">
+
+</div>
+</section>
 <section id="sexta-edição" class="level2 edicao-container" style="background-color: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 5px solid #1a365d; margin-bottom: 50px;">
 <h2 class="anchored" data-anchor-id="sexta-edição">Sexta Edição</h2>
 <p><strong>Responsáveis pela editoração:</strong> Paula Leandra, Ester Maria, Isabela Maísa e Luise Homobono | <em>Publicado em novembro de 2026</em></p>

@@ -2,6 +2,46 @@
 
 Nesta seção, reunimos nossas publicações periódicas que traduzem a complexidade econômica para o dia a dia. Navegue pelas nossas edições e descubra como a produção acadêmica se conecta com o mundo real.
 
+### [Assinaturas esquecidas: o custo para cancelar uma subscrição](../Newsletter/Estilo21.llms.md)
+
+A renovação automática mantém despesas no orçamento. O tempo e o esforço para cancelar ajudam a explicar por que algumas cobranças persistem.
+
+11/12/2026
+
+Ana Clara Bortolon, 4º semestre de Finanças e Negócios, e Marcela Marques, 6º semestre de Finanças e Negócios
+
+### [Por que não dá para escolher o serviço de água e esgoto?](../Newsletter/Estilo22.llms.md)
+
+Privatizada ou não, a Sabesp continua sendo a única opção na torneira de milhões de paulistas, e é a regulação que decide se esse monopólio trabalha a favor do consumidor.
+
+11/12/2026
+
+Luiz Gustavo Neri e João Pedro Amaral Araujo, 6° semestre de Ciências Econômicas
+
+### [Quem é o responsável pela baixa produtividade brasileira?](../Newsletter/Estilo23.llms.md)
+
+O brasileiro trabalha mais horas que os americanos e alemães, mas a produtividade depende de fatores estruturais, e não da jornada trabalhista.
+
+11/12/2026
+
+Luiz Henrique Alves do Nascimento - 8° semestre de Ciências Econômicas; Patrícia Lutaif - 6° semestre de Ciência Econômicas
+
+### [Ajuste fiscal: o preço de colocar as contas em ordem.](../Newsletter/Estilo24.llms.md)
+
+Novo pacote amplia instrumentos para controlar despesas e receitas, mas reacende o debate sobre dívida pública, juros e espaço para financiar políticas públicas.
+
+11/12/2026
+
+Raphaela Minhoto Cunha, 4° semestre de Finanças e Negócios, e Benedito Moreno Nogueira Junior, 2° semestre de Economia
+
+::::
+
+## Sétima Edição
+
+**Responsáveis pela editoração:** Paula Leandra, Ester Maria, Isabela Maísa e Luise Homobono \| *Publicado em novembro de 2026*
+
+------------------------------------------------------------------------
+
 ## Sexta Edição
 
 **Responsáveis pela editoração:** Paula Leandra, Ester Maria, Isabela Maísa e Luise Homobono \| *Publicado em novembro de 2026*

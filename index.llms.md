@@ -36,15 +36,15 @@ Dólar comercial R\$ 5,09 07/08/2026
 
 Euro R\$ 5,88 07/08/2026
 
-5
+7
 
 edições publicadas
 
-20
+28
 
 textos no acervo
 
-4
+3
 
 textos por edição
 
