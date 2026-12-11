@@ -7,6 +7,8 @@ format:
     toc: false
     css: styles.css
 ---
+
+```{=html}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -16,7 +18,9 @@ format:
   "url": "https://tamaseaeconomia.github.io/"
 }
 </script>
----
+```
+
+------------------------------------------------------------------------
 
 ```{=html}
 <section class="home-hero faixa-larga">
@@ -30,7 +34,7 @@ format:
     <p class="hero-punchline">Todo mundo fala de juros, câmbio e inflação. <span class="destaque">Tá, mas e a economia?</span></p>
     <p class="hero-chamada">Uma newsletter feita por estudantes de Economia da FEA-RP/USP: macroeconomia, mercados e política econômica traduzidos para o dia a dia, com rigor técnico e linguagem acessível.</p>
     <div class="hero-botoes">
-      <a class="botao-primario" href="Newsletter/indexNe.html">Ler a sexta edição</a>
+      <a class="botao-primario" href="Newsletter/indexNe.html">Ler a sétima edição</a>
       <a class="botao-vazado" href="email.html">Receba no e-mail</a>
     </div>
   </div>
@@ -40,40 +44,40 @@ format:
   <div class="secao-interna">
     <div class="secao-cabecalho">
       <h2 class="secao-titulo">Últimos artigos</h2>
-      <span class="secao-link">Sexta edição · Novembro de 2026</span>
+      <span class="secao-link">Sétima edição · Dezembro de 2026</span>
     </div>
 
     <div class="carrossel">
       <button class="carrossel-seta carrossel-seta-esq" type="button" aria-label="Artigos anteriores">&#8249;</button>
       <button class="carrossel-seta carrossel-seta-dir" type="button" aria-label="Próximos artigos">&#8250;</button>
       <div class="carrossel-trilho">
-      <a class="cartao-artigo" href="Newsletter/Estilo17.html">
-        <span class="cartao-etiqueta">Sexta edição</span>
-        <span class="cartao-titulo">Recorde nas exportações, restrições nos destinos: o paradoxo da proteína animal brasileira</span>
-        <span class="cartao-resumo">China, União Europeia e Estados Unidos intensificam suas barreiras comerciais. Como as medidas protecionistas afetam as exportações de proteína animal brasileira e o mercado interno?</span>
-        <span class="cartao-autoria">Luiz Henrique e Patricia · Novembro de 2026</span>
+      <a class="cartao-artigo" href="Newsletter/Estilo24.html">
+        <span class="cartao-etiqueta">Sétima edição</span>
+        <span class="cartao-titulo">Ajuste fiscal: o preço de colocar as contas em ordem.</span>
+        <span class="cartao-resumo">Novo pacote amplia instrumentos para controlar despesas e receitas, mas reacende o debate sobre dívida pública, juros e espaço para financiar políticas públicas.</span>
+        <span class="cartao-autoria">Benedito e Raphaela · Dezembro de 2026</span>
       </a>
 
-      <a class="cartao-artigo" href="Newsletter/Estilo18.html">
-        <span class="cartao-etiqueta">Sexta edição</span>
-        <span class="cartao-titulo">Enron: quando a auditoria deixa de ser sinala</span>
-        <span class="cartao-resumo">Em dezembro, a falência da Enron completa 25 anos. O caso, que passou até por uma usina em Cuiabá, mostra o que acontece quando o auditor também vende consultoria e o mercado deixa de acreditar nos balanços.</span>
-        <span class="cartao-autoria">Benedito e Raphaela · Novembro de 2026</span>
+      <a class="cartao-artigo" href="Newsletter/Estilo23.html">
+        <span class="cartao-etiqueta">Sétima edição</span>
+        <span class="cartao-titulo">Quem é o responsável pela baixa produtividade brasileira?</span>
+        <span class="cartao-resumo">O brasileiro trabalha mais horas que os americanos e alemães, mas a produtividade depende de fatores estruturais, e não da jornada trabalhista.</span>
+        <span class="cartao-autoria">Luiz Henrique e Patricia · Dezembro de 2026</span>
       </a>
 
-      <a class="cartao-artigo" href="Newsletter/Estilo19.html">
-        <span class="cartao-etiqueta">Sexta edição</span>
-        <span class="cartao-titulo">A inteligência artificial vai roubar nossos empregos? O que a Economia tem a dizer</span>
-        <span class="cartao-resumo">Entre a promessa de ganhos de produtividade e o risco de ampliar desigualdades, o futuro do trabalho depende de como a tecnologia será utilizada — e de quais oportunidades surgirão no caminho.</span>
-        <span class="cartao-autoria">Luiz Gustavo e João Pedro · Novembro de 2026</span>
+      <a class="cartao-artigo" href="Newsletter/Estilo22.html">
+        <span class="cartao-etiqueta">Sétima edição</span>
+        <span class="cartao-titulo">Por que não dá para escolher o serviço de água e esgoto?</span>
+        <span class="cartao-resumo">Privatizada ou não, a Sabesp continua sendo a única opção na torneira de milhões de paulistas, e é a regulação que decide se esse monopólio trabalha a favor do consumidor.</span>
+        <span class="cartao-autoria">Luiz Gustavo e João Pedro · Dezembro de 2026</span>
       </a>
 
-      <a class="cartao-artigo" href="Newsletter/Estilo20.html">
-        <span class="cartao-etiqueta">Sexta edição</span>
-        <span class="cartao-titulo">A inflação caiu. Por que o supermercado continua caro? </span>
+      <a class="cartao-artigo" href="Newsletter/Estilo21.html">
+        <span class="cartao-etiqueta">Sétima edição</span>
+        <span class="cartao-titulo">Assinaturas esquecidas: o custo para cancelar uma subscrição </span>
         <span class="cartao-resumo">
-Uma queda no índice nem sempre se manifesta com a mesma intensidade no carrinho de compras. Entenda como os números afetam o seu bolso.</span>
-        <span class="cartao-autoria">Ana Clara e Marcela · Novembro de 2026</span>
+A renovação automática mantém despesas no orçamento. O tempo e o esforço para cancelar ajudam a explicar por que algumas cobranças persistem.</span>
+        <span class="cartao-autoria">Ana Clara e Marcela · Dezembro de 2026</span>
       </a>
       </div>
       <div class="carrossel-rodape">

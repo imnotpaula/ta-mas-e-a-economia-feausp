@@ -12,15 +12,11 @@ format:
 
 ##O peso das cobranças recorrentes
 
-Uma fatura pode reunir a mensalidade da academia, um aplicativo de música e duas plataformas de vídeo. Uma das plataformas foi contratada para assistir a uma série que já terminou, mas a cobrança mensal continua. Enquanto o contrato permanece ativo, o pagamento se repete mesmo quando o uso muda.
-Essa é uma das questões centrais da chamada economia das assinaturas, modelo em que se paga periodicamente pelo acesso a um serviço por determinado período. Essa forma de cobrança traz conveniência, pois dispensa a decisão de comprar a cada uso. A escolha de contratar, porém, pode ter sido tomada em circunstâncias diferentes das atuais. Avaliar a renovação, portanto, exige responder a duas perguntas: qual é o benefício de continuar tendo acesso ao serviço e o que seria possível fazer com o dinheiro e o tempo dedicados a ele.
+Uma fatura pode reunir a mensalidade da academia, um aplicativo de música e duas plataformas de vídeo. Uma das plataformas foi contratada para assistir a uma série que já terminou, mas a cobrança mensal continua. Enquanto o contrato permanece ativo, o pagamento se repete mesmo quando o uso muda. Essa é uma das questões centrais da chamada economia das assinaturas, modelo em que se paga periodicamente pelo acesso a um serviço por determinado período. Essa forma de cobrança traz conveniência, pois dispensa a decisão de comprar a cada uso. A escolha de contratar, porém, pode ter sido tomada em circunstâncias diferentes das atuais. Avaliar a renovação, portanto, exige responder a duas perguntas: qual é o benefício de continuar tendo acesso ao serviço e o que seria possível fazer com o dinheiro e o tempo dedicados a ele.
 
 ## A frequência de uso e o valor do acesso
 
-Considere uma academia com mensalidade de R\$ 120,00. Com 12 visitas no mês, o custo médio por ida é de R$ 10,00. Com oito visitas, sobe para R\$ 15,00. Com quatro, chega a R\$ 30,00. A mensalidade permanece a mesma em todos os cenários.
-Se a mesma academia oferecer entrada avulsa por R\$ 25,00, quatro visitas custam R\$ 100,00 e cinco custam R\$ 125,00. Comparar os dois formatos depende, portanto, da frequência esperada. O excesso de confiança pode afetar essa previsão quando a pessoa superestima a regularidade com que conseguirá treinar.
-A frequência de uso oferece uma referência para a comparação, mas o acesso também pode ter valor por si só. Uma pessoa pode pagar pela flexibilidade de treinar em horários diferentes ou pela possibilidade de assistir a um conteúdo específico. O valor da assinatura depende do uso esperado e de quanto essas possibilidades importam para quem contrata.
-
+Considere uma academia com mensalidade de R\$ 120,00. Com 12 visitas no mês, o custo médio por ida é de R\$ 10,00. Com oito visitas, sobe para R\$ 15,00. Com quatro, chega a R\$ 30,00. A mensalidade permanece a mesma em todos os cenários. Se a mesma academia oferecer entrada avulsa por R\$ 25,00, quatro visitas custam R\$ 100,00 e cinco custam R\$ 125,00. Comparar os dois formatos depende, portanto, da frequência esperada. O excesso de confiança pode afetar essa previsão quando a pessoa superestima a regularidade com que conseguirá treinar. A frequência de uso oferece uma referência para a comparação, mas o acesso também pode ter valor por si só. Uma pessoa pode pagar pela flexibilidade de treinar em horários diferentes ou pela possibilidade de assistir a um conteúdo específico. O valor da assinatura depende do uso esperado e de quanto essas possibilidades importam para quem contrata.
 
 ## Renovação automática e inércia
 
@@ -41,7 +37,7 @@ Em um relatório sobre práticas de comércio digital, a Federal Trade Commissio
 Procurar a opção de saída e percorrer etapas adicionais gera custos de transação. Mesmo quando o contrato permite sair sem multa, o consumidor precisa dedicar atenção e tempo ao procedimento. A facilidade de encerrar o serviço é, portanto, uma condição relevante para comparar assinaturas já no momento da contratação.
 
 ::: caixinha-lateral-dir
-**“Tá, mas e a economia?” —  Custos de transação**
+**“Tá, mas e a economia?” — Custos de transação**
 
 Custos de transação são os recursos gastos para realizar ou encerrar uma troca econômica. Incluem tempo e esforço para obter informações, avaliar condições e cumprir procedimentos. Esses custos influenciam a decisão de firmar, manter ou encerrar um contrato.
 :::
@@ -50,30 +46,26 @@ Custos de transação são os recursos gastos para realizar ou encerrar uma troc
 
 Uma mensalidade isolada pode representar uma parcela pequena do orçamento. Quando várias cobranças se repetem no mesmo período, o total anual ajuda a dimensionar o compromisso. A tabela reúne quatro assinaturas hipotéticas e mostra o que aconteceria se todas fossem mantidas por 12 meses.
 
-
-| Serviço                                | Por mês      | Em 12 meses    |
-|:---------------------------------------|-------------:|---------------:|
-| Academia                               | R\$ 120,00   | R\$ 1.440,00   |
-| Duas plataformas de streaming de vídeo | R\$ 70,00    | R\$ 840,00     |
-| Serviço de música                      | R\$ 25,00    | R\$ 300,00     |
+| Serviço                                |        Por mês |      Em 12 meses |
+|:---------------------------------------|---------------:|-----------------:|
+| Academia                               |     R\$ 120,00 |     R\$ 1.440,00 |
+| Duas plataformas de streaming de vídeo |      R\$ 70,00 |       R\$ 840,00 |
+| Serviço de música                      |      R\$ 25,00 |       R\$ 300,00 |
 | **Total**                              | **R\$ 215,00** | **R\$ 2.580,00** |
 
 : Quanto as assinaturas somam em um ano
 
 Fonte: elaboração própria. Valores hipotéticos,constantes por 12 meses, sem reajustes ou descontos. Não representam preços de marcas específicas.
 
-No cenário da tabela, as quatro assinaturas somam R\$ 215,00 por mês. O total de R\$ 2.580,00 em 12 meses mostra quanto da renda já está comprometida se todas as cobranças continuassem. Para decidir quais serviços manter, vale examinar cada mensalidade separadamente e considerar quanto ainda se espera usar o serviço no período da próxima cobrança.
-Avaliar a renovação implica considerar o que a mensalidade poderia financiar. Se o melhor uso alternativo fosse pagar parte de um curso, o custo de oportunidade seria o benefício que essa contribuição traria. Nos planos anuais pagos à vista, também pesa a liquidez. Mesmo com desconto no total do ano, o pagamento antecipado reduz o dinheiro disponível para outras despesas no mês da contratação.
+No cenário da tabela, as quatro assinaturas somam R\$ 215,00 por mês. O total de R\$ 2.580,00 em 12 meses mostra quanto da renda já está comprometida se todas as cobranças continuassem. Para decidir quais serviços manter, vale examinar cada mensalidade separadamente e considerar quanto ainda se espera usar o serviço no período da próxima cobrança. Avaliar a renovação implica considerar o que a mensalidade poderia financiar. Se o melhor uso alternativo fosse pagar parte de um curso, o custo de oportunidade seria o benefício que essa contribuição traria. Nos planos anuais pagos à vista, também pesa a liquidez. Mesmo com desconto no total do ano, o pagamento antecipado reduz o dinheiro disponível para outras despesas no mês da contratação.
 
 ::: caixinha-lateral-esq
-**“Tá, mas e a economia?” —  Custo de oportunidade**
+**“Tá, mas e a economia?” — Custo de oportunidade**
 
 Custo de oportunidade é o valor da melhor alternativa de que se abre mão ao fazer uma escolha. Para identificá-lo, considera-se o benefício que essa alternativa teria proporcionado nas mesmas condições em que a decisão foi tomada.
 :::
 
-Cancelar uma assinatura pode exigir tempo para localizar o canal correto, aguardar atendimento e confirmar o pedido. Em levantamento da Comissão Europeia (2026), 34% dos entrevistados que relataram problemas com contratos digitais disseram ter gasto mais tempo do que pretendiam. O dado não mede especificamente o tempo de cancelamento, mas mostra que lidar com esses contratos pode ter um custo além do preço pago.
-Em um experimento de campo, Mas e Pallais (2019) compararam escolhas entre ofertas de trabalho com diferentes salários e jornadas para estimar o valor do tempo fora do trabalho. Na análise das assinaturas, esse raciocínio ajuda a entender por que a mesma espera pode pesar de modo diferente conforme a atividade que ela adia.
-Considere uma assinatura de R\$ 35 por mês cujo cancelamento leva 15 minutos e não tem multa. Os 15 minutos fazem parte do esforço necessário para encerrar o serviço. Se a assinatura for renovada antes que a pessoa conclua o cancelamento, ela pagará mais R\$ 35.
+Cancelar uma assinatura pode exigir tempo para localizar o canal correto, aguardar atendimento e confirmar o pedido. Em levantamento da Comissão Europeia (2026), 34% dos entrevistados que relataram problemas com contratos digitais disseram ter gasto mais tempo do que pretendiam. O dado não mede especificamente o tempo de cancelamento, mas mostra que lidar com esses contratos pode ter um custo além do preço pago. Em um experimento de campo, Mas e Pallais (2019) compararam escolhas entre ofertas de trabalho com diferentes salários e jornadas para estimar o valor do tempo fora do trabalho. Na análise das assinaturas, esse raciocínio ajuda a entender por que a mesma espera pode pesar de modo diferente conforme a atividade que ela adia. Considere uma assinatura de R\$ 35 por mês cujo cancelamento leva 15 minutos e não tem multa. Os 15 minutos fazem parte do esforço necessário para encerrar o serviço. Se a assinatura for renovada antes que a pessoa conclua o cancelamento, ela pagará mais R\$ 35.
 
 ## A decisão antes da próxima cobrança
 
@@ -88,7 +80,7 @@ Quando os custos de saída são conhecidos, o consumidor consegue comparar o ben
 ::: callout-tip
 #### ODS 12 · Consumo e produção responsáveis
 
-A meta 12.8 promove o acesso à informação sobre desenvolvimento sustentável (Nações Unidas no Brasil, [s.d.]). Nas assinaturas, a transparência sobre preços, renovação e cancelamento ajuda a avaliar se manter o serviço faz sentido diante do uso esperado.
+A meta 12.8 promove o acesso à informação sobre desenvolvimento sustentável (Nações Unidas no Brasil, \[s.d.\]). Nas assinaturas, a transparência sobre preços, renovação e cancelamento ajuda a avaliar se manter o serviço faz sentido diante do uso esperado.
 :::
 
 **Transparência em Uso de IA:** As autoras utilizaram o Claude para pesquisa, organização do texto e revisão ortográfica e gramatical. O ChatGPT apoiou a pesquisa bibliográfica e a revisão editorial. A autoria e a revisão final são de responsabilidade das autoras.
@@ -103,8 +95,7 @@ FEDERAL TRADE COMMISSION (FTC). Bringing Dark Patterns to Light: staff report. W
 
 MAS, Alexandre; PALLAIS, Amanda. Labor supply and the value of non-work time: experimental estimates from the field. American Economic Review: Insights, v. 1, n. 1, p. 111–126, 2019. Disponível em: <https://doi.org/10.1257/aeri.20180070.>
 
-NAÇÕES UNIDAS NO BRASIL. Objetivo de Desenvolvimento Sustentável 12: consumo e produção responsáveis. [s.d.]. Disponível em: <https://brasil.un.org/pt-br/sdgs/12.> 
-
+NAÇÕES UNIDAS NO BRASIL. Objetivo de Desenvolvimento Sustentável 12: consumo e produção responsáveis. \[s.d.\]. Disponível em: <https://brasil.un.org/pt-br/sdgs/12.>
 
 ::: botoes-fim-de-pagina
 [Voltar para a Newsletter](indexNe.qmd){.btn-voltar}
