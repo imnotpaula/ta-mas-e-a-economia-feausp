@@ -62,6 +62,17 @@ listing:
 ---
 
 :::: {.edicao-container style="background-color: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 5px solid #1a365d; margin-bottom: 50px;"}
+## Sétima Edição
+
+**Responsáveis pela editoração:** Paula Leandra, Ester Maria, Isabela Maísa e Luise Homobono \| *Publicado em novembro de 2026*
+
+------------------------------------------------------------------------
+
+::: {#setima-edicao}
+:::
+::::
+
+:::: {.edicao-container style="background-color: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 5px solid #1a365d; margin-bottom: 50px;"}
 ## Sexta Edição
 
 **Responsáveis pela editoração:** Paula Leandra, Ester Maria, Isabela Maísa e Luise Homobono \| *Publicado em novembro de 2026*
