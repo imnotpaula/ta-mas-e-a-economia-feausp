@@ -123,15 +123,15 @@ A renovação automática mantém despesas no orçamento. O tempo e o esforço p
   <div class="secao-interna">
     <div class="grade-numeros">
       <div class="numero-item">
-        <div class="numero-valor">5</div>
+        <div class="numero-valor">7</div>
         <div class="numero-rotulo">edições publicadas</div>
       </div>
       <div class="numero-item">
-        <div class="numero-valor">20</div>
+        <div class="numero-valor">28</div>
         <div class="numero-rotulo">textos no acervo</div>
       </div>
       <div class="numero-item">
-        <div class="numero-valor">4</div>
+        <div class="numero-valor">3</div>
         <div class="numero-rotulo">textos por edição</div>
       </div>
       <div class="numero-item">

@@ -5,6 +5,14 @@ format:
   html:
     page-layout: full
 listing:
+ - id: Sétima-edicao
+    contents:
+      - "Estilo21.qmd"
+      - "Estilo22.qmd"
+      - "Estilo23.qmd"
+      - "Estilo24.qmd"
+    type: default
+    sort: false
   - id: Sexta-edicao
     contents:
       - "Estilo17.qmd"
@@ -54,7 +62,6 @@ listing:
 ---
 
 :::: {.edicao-container style="background-color: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 5px solid #1a365d; margin-bottom: 50px;"}
-
 ## Sexta Edição
 
 **Responsáveis pela editoração:** Paula Leandra, Ester Maria, Isabela Maísa e Luise Homobono \| *Publicado em novembro de 2026*
