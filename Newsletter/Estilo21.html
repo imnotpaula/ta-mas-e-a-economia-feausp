@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Ana Clara Bortolon, 4º semestre de Finanças e Negócios, e Marcela Marques, 6º semestre de Finanças e Negócios">
+<meta name="dcterms.date" content="2026-11-12">
+<meta name="description" content="A renovação automática mantém despesas no orçamento. O tempo e o esforço para cancelar ajudam a explicar por que algumas cobranças persistem.">
+
+<title>Assinaturas esquecidas: o custo para cancelar uma subscrição – Tá, mas e a economia?</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../imagens/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-b3f98db2747928e511f9cf106ca999ab.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-VT21GYZ4R3"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-VT21GYZ4R3', { 'anonymize_ip': true});
+</script>
+<script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@graph": [
+
+    {
+
+      "@type": "Organization",
+
+      "@id": "https://tamaseaeconomia.github.io/#organizacao",
+
+      "name": "Tá, mas e a economia?",
+
+      "url": "https://tamaseaeconomia.github.io/",
+
+      "logo": "https://tamaseaeconomia.github.io/imagens/logo_wordmark.png",
+
+      "description": "Newsletter feita por estudantes de Economia da FEA-RP/USP sobre macroeconomia, mercados e política econômica, com rigor técnico e linguagem acessível.",
+
+      "parentOrganization": {
+
+        "@type": "CollegeOrUniversity",
+
+        "name": "Faculdade de Economia, Administração e Contabilidade de Ribeirão Preto (FEA-RP/USP)",
+
+        "url": "https://www.fearp.usp.br/"
+
+      },
+
+      "sameAs": [
+
+        "https://www.instagram.com/tamaseaeconomia",
+
+        "https://www.linkedin.com/in/t%C3%A1-mas-e-a-economia-aex-fearp-0a6837394/"
+
+      ]
+
+    },
+
+    {
+
+      "@type": "WebSite",
+
+      "@id": "https://tamaseaeconomia.github.io/#site",
+
+      "name": "Tá, mas e a economia?",
+
+      "url": "https://tamaseaeconomia.github.io/",
+
+      "inLanguage": "pt-BR",
+
+      "publisher": { "@id": "https://tamaseaeconomia.github.io/#organizacao" }
+
+    }
+
+  ]
+
+}
+
+</script>
+
+
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="news-custom.css">
+<meta property="og:title" content="Assinaturas esquecidas: o custo para cancelar uma subscrição – Tá, mas e a economia?">
+<meta property="og:description" content="A renovação automática mantém despesas no orçamento. O tempo e o esforço para cancelar ajudam a explicar por que algumas cobranças persistem.">
+<meta property="og:site_name" content="Tá, mas e a economia?">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:title" content="Assinaturas esquecidas: o custo para cancelar uma subscrição – Tá, mas e a economia?">
+<meta name="twitter:description" content="A renovação automática mantém despesas no orçamento. O tempo e o esforço para cancelar ajudam a explicar por que algumas cobranças persistem.">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../imagens/logo_wordmark.png" alt="" class="navbar-logo light-content">
+    <img src="../imagens/logo_wordmark.png" alt="" class="navbar-logo dark-content">
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../Newsletter/indexNe.html"> 
+<span class="menu-text">Newsletter</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sobre.html"> 
+<span class="menu-text">Quem somos?</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../email.html"> 
+<span class="menu-text">Receba no email</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.instagram.com/tamaseaeconomia"> <i class="bi bi-instagram" role="img" aria-label="Instagram">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/t%C3%A1-mas-e-a-economia-aex-fearp-0a6837394/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Assinaturas esquecidas: o custo para cancelar uma subscrição</h1>
+</div>
+
+<div>
+  <div class="description">
+    A renovação automática mantém despesas no orçamento. O tempo e o esforço para cancelar ajudam a explicar por que algumas cobranças persistem.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Autor</div>
+    <div class="quarto-title-meta-contents">
+             <p>Ana Clara Bortolon, 4º semestre de Finanças e Negócios, e Marcela Marques, 6º semestre de Finanças e Negócios </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Data de Publicação</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">11/12/2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>##O peso das cobranças recorrentes</p>
+<p>Uma fatura pode reunir a mensalidade da academia, um aplicativo de música e duas plataformas de vídeo. Uma das plataformas foi contratada para assistir a uma série que já terminou, mas a cobrança mensal continua. Enquanto o contrato permanece ativo, o pagamento se repete mesmo quando o uso muda. Essa é uma das questões centrais da chamada economia das assinaturas, modelo em que se paga periodicamente pelo acesso a um serviço por determinado período. Essa forma de cobrança traz conveniência, pois dispensa a decisão de comprar a cada uso. A escolha de contratar, porém, pode ter sido tomada em circunstâncias diferentes das atuais. Avaliar a renovação, portanto, exige responder a duas perguntas: qual é o benefício de continuar tendo acesso ao serviço e o que seria possível fazer com o dinheiro e o tempo dedicados a ele.</p>
+<section id="a-frequência-de-uso-e-o-valor-do-acesso" class="level2">
+<h2 class="anchored" data-anchor-id="a-frequência-de-uso-e-o-valor-do-acesso">A frequência de uso e o valor do acesso</h2>
+<p>Considere uma academia com mensalidade de R$ 120,00. Com 12 visitas no mês, o custo médio por ida é de R$ 10,00. Com oito visitas, sobe para R$ 15,00. Com quatro, chega a R$ 30,00. A mensalidade permanece a mesma em todos os cenários. Se a mesma academia oferecer entrada avulsa por R$ 25,00, quatro visitas custam R$ 100,00 e cinco custam R$ 125,00. Comparar os dois formatos depende, portanto, da frequência esperada. O excesso de confiança pode afetar essa previsão quando a pessoa superestima a regularidade com que conseguirá treinar. A frequência de uso oferece uma referência para a comparação, mas o acesso também pode ter valor por si só. Uma pessoa pode pagar pela flexibilidade de treinar em horários diferentes ou pela possibilidade de assistir a um conteúdo específico. O valor da assinatura depende do uso esperado e de quanto essas possibilidades importam para quem contrata.</p>
+</section>
+<section id="renovação-automática-e-inércia" class="level2">
+<h2 class="anchored" data-anchor-id="renovação-automática-e-inércia">Renovação automática e inércia</h2>
+<p>Na renovação automática, a continuidade da assinatura é a opção padrão. A cobrança ocorre quando o assinante deixa o prazo passar. Se o contrato prevê o encerramento automático de um período gratuito, é preciso confirmar a contratação para que o primeiro pagamento ocorra.</p>
+<div class="caixinha-lateral-esq">
+<p><strong>“Tá, mas e a economia?” — Opção padrão</strong></p>
+<p>Opção padrão é a alternativa que entra em vigor na ausência de uma escolha ativa. A forma como ela é definida influencia a decisão porque o indivíduo precisa tomar uma iniciativa para selecionar uma alternativa diferente.</p>
+</div>
+<p>A inércia pode ter origens distintas. O assinante pode se esquecer da renovação ou lembrar da cobrança e adiar o pedido porque cancelar exige esforço. Nos dois casos, a contratação original continua produzindo cobranças mesmo depois de o uso cair.</p>
+<p>Einav, Klopack e Mahoney (2025) observaram taxas de cancelamento mais altas nos meses em que o cartão de pagamento era substituído e o assinante precisava confirmar a renovação. O resultado é compatível com a desatenção às cobranças ou com os custos de mudar a decisão. Os dados do estudo não permitem separar o peso de cada explicação.</p>
+<p>Em um relatório sobre práticas de comércio digital, a Federal Trade Commission (FTC, 2022), órgão de defesa do consumidor dos Estados Unidos, descreve um caso em que, segundo a investigação, a plataforma de aprendizagem ABCmouse exigia a passagem por seis a nove telas para cancelar uma assinatura. Algumas opções desviavam o usuário do caminho de cancelamento. A contagem de telas dimensiona o número de etapas do processo. A duração também dependeria do tempo para localizar e concluir cada etapa.</p>
+<p>Procurar a opção de saída e percorrer etapas adicionais gera custos de transação. Mesmo quando o contrato permite sair sem multa, o consumidor precisa dedicar atenção e tempo ao procedimento. A facilidade de encerrar o serviço é, portanto, uma condição relevante para comparar assinaturas já no momento da contratação.</p>
+<div class="caixinha-lateral-dir">
+<p><strong>“Tá, mas e a economia?” — Custos de transação</strong></p>
+<p>Custos de transação são os recursos gastos para realizar ou encerrar uma troca econômica. Incluem tempo e esforço para obter informações, avaliar condições e cumprir procedimentos. Esses custos influenciam a decisão de firmar, manter ou encerrar um contrato.</p>
+</div>
+</section>
+<section id="o-que-as-assinaturas-custam-em-dinheiro-e-tempo" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-as-assinaturas-custam-em-dinheiro-e-tempo">O que as assinaturas custam em dinheiro e tempo</h2>
+<p>Uma mensalidade isolada pode representar uma parcela pequena do orçamento. Quando várias cobranças se repetem no mesmo período, o total anual ajuda a dimensionar o compromisso. A tabela reúne quatro assinaturas hipotéticas e mostra o que aconteceria se todas fossem mantidas por 12 meses.</p>
+<table class="caption-top table">
+<caption>Quanto as assinaturas somam em um ano</caption>
+<colgroup>
+<col style="width: 54%">
+<col style="width: 21%">
+<col style="width: 24%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Serviço</th>
+<th style="text-align: right;">Por mês</th>
+<th style="text-align: right;">Em 12 meses</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Academia</td>
+<td style="text-align: right;">R$ 120,00</td>
+<td style="text-align: right;">R$ 1.440,00</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Duas plataformas de streaming de vídeo</td>
+<td style="text-align: right;">R$ 70,00</td>
+<td style="text-align: right;">R$ 840,00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Serviço de música</td>
+<td style="text-align: right;">R$ 25,00</td>
+<td style="text-align: right;">R$ 300,00</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;"><strong>R$ 215,00</strong></td>
+<td style="text-align: right;"><strong>R$ 2.580,00</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Fonte: elaboração própria. Valores hipotéticos,constantes por 12 meses, sem reajustes ou descontos. Não representam preços de marcas específicas.</p>
+<p>No cenário da tabela, as quatro assinaturas somam R$ 215,00 por mês. O total de R$ 2.580,00 em 12 meses mostra quanto da renda já está comprometida se todas as cobranças continuassem. Para decidir quais serviços manter, vale examinar cada mensalidade separadamente e considerar quanto ainda se espera usar o serviço no período da próxima cobrança. Avaliar a renovação implica considerar o que a mensalidade poderia financiar. Se o melhor uso alternativo fosse pagar parte de um curso, o custo de oportunidade seria o benefício que essa contribuição traria. Nos planos anuais pagos à vista, também pesa a liquidez. Mesmo com desconto no total do ano, o pagamento antecipado reduz o dinheiro disponível para outras despesas no mês da contratação.</p>
+<div class="caixinha-lateral-esq">
+<p><strong>“Tá, mas e a economia?” — Custo de oportunidade</strong></p>
+<p>Custo de oportunidade é o valor da melhor alternativa de que se abre mão ao fazer uma escolha. Para identificá-lo, considera-se o benefício que essa alternativa teria proporcionado nas mesmas condições em que a decisão foi tomada.</p>
+</div>
+<p>Cancelar uma assinatura pode exigir tempo para localizar o canal correto, aguardar atendimento e confirmar o pedido. Em levantamento da Comissão Europeia (2026), 34% dos entrevistados que relataram problemas com contratos digitais disseram ter gasto mais tempo do que pretendiam. O dado não mede especificamente o tempo de cancelamento, mas mostra que lidar com esses contratos pode ter um custo além do preço pago. Em um experimento de campo, Mas e Pallais (2019) compararam escolhas entre ofertas de trabalho com diferentes salários e jornadas para estimar o valor do tempo fora do trabalho. Na análise das assinaturas, esse raciocínio ajuda a entender por que a mesma espera pode pesar de modo diferente conforme a atividade que ela adia. Considere uma assinatura de R$ 35 por mês cujo cancelamento leva 15 minutos e não tem multa. Os 15 minutos fazem parte do esforço necessário para encerrar o serviço. Se a assinatura for renovada antes que a pessoa conclua o cancelamento, ela pagará mais R$ 35.</p>
+</section>
+<section id="a-decisão-antes-da-próxima-cobrança" class="level2">
+<h2 class="anchored" data-anchor-id="a-decisão-antes-da-próxima-cobrança">A decisão antes da próxima cobrança</h2>
+<p>Considerar o tempo necessário para cancelar ajuda a explicar por que a decisão pode ser adiada mesmo quando o serviço perdeu utilidade. O esforço de cancelar é imediato, enquanto a economia aparece nas cobranças futuras. A renovação automática faz com que deixar o prazo passar tenha um efeito financeiro sem exigir uma nova decisão.</p>
+<p>A avaliação também considera o que se perde ao sair. Uma assinatura pouco usada pode manter acesso a um conteúdo que a pessoa valoriza ou permitir o uso de um serviço em horários convenientes. Esse benefício importa na comparação com o valor da mensalidade e ajuda a explicar por que a frequência de uso, sozinha, pode levar a conclusões diferentes sobre planos com o mesmo preço.</p>
+<p>O momento da próxima renovação também pesa na decisão. Enquanto houver tempo para concluir o pedido antes da data de cobrança, é possível escolher quando fazer isso. Se o adiamento ultrapassar a data, a próxima mensalidade passa a integrar o custo de manter o acesso por mais um ciclo.</p>
+<p>Quando os custos de saída são conhecidos, o consumidor consegue comparar o benefício de manter o acesso com outros usos para a mensalidade e com o tempo necessário para encerrar a cobrança. Essa comparação torna mais visível uma parte do custo das assinaturas que dificilmente aparece na fatura.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Dica</span>ODS 12 · Consumo e produção responsáveis
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A meta 12.8 promove o acesso à informação sobre desenvolvimento sustentável (Nações Unidas no Brasil, [s.d.]). Nas assinaturas, a transparência sobre preços, renovação e cancelamento ajuda a avaliar se manter o serviço faz sentido diante do uso esperado.</p>
+</div>
+</div>
+<p><strong>Transparência em Uso de IA:</strong> As autoras utilizaram o Claude para pesquisa, organização do texto e revisão ortográfica e gramatical. O ChatGPT apoiou a pesquisa bibliográfica e a revisão editorial. A autoria e a revisão final são de responsabilidade das autoras.</p>
+<p><strong>Para saber mais:</strong></p>
+<p>COMISSÃO EUROPEIA. Impact assessment report. Bruxelas: Comissão Europeia, 11 nov. 2026. SWD(2026) 1101 final. Disponível em: Publications Office of the European Union.</p>
+<p>EINAV, Liran; KLOPACK, Ben; MAHONEY, Neale. Selling subscriptions. American Economic Review, v. 115, n.&nbsp;5, p.&nbsp;1650–1671, 2025. Disponível em: <a href="https://doi.org/10.1257/aer.20231612" class="uri">https://doi.org/10.1257/aer.20231612</a>.</p>
+<p>FEDERAL TRADE COMMISSION (FTC). Bringing Dark Patterns to Light: staff report. Washington, DC: FTC, 2022. Disponível em: <a href="https://www.ftc.gov/reports/bringing-dark-patterns-light." class="uri">https://www.ftc.gov/reports/bringing-dark-patterns-light.</a></p>
+<p>MAS, Alexandre; PALLAIS, Amanda. Labor supply and the value of non-work time: experimental estimates from the field. American Economic Review: Insights, v. 1, n.&nbsp;1, p.&nbsp;111–126, 2019. Disponível em: <a href="https://doi.org/10.1257/aeri.20180070." class="uri">https://doi.org/10.1257/aeri.20180070.</a></p>
+<p>NAÇÕES UNIDAS NO BRASIL. Objetivo de Desenvolvimento Sustentável 12: consumo e produção responsáveis. [s.d.]. Disponível em: <a href="https://brasil.un.org/pt-br/sdgs/12." class="uri">https://brasil.un.org/pt-br/sdgs/12.</a></p>
+<div class="botoes-fim-de-pagina">
+<p><a href="../Newsletter/indexNe.html" class="btn-voltar">Voltar para a Newsletter</a></p>
+<p><a href="../Newsletter/Estilo22.html" class="btn-proximo">Ler o próximo texto</a></p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/tamaseaeconomia\.github\.io\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Site desenvolvido por <a href="https://www.linkedin.com/in/paula-oliveira-431271220/" style="color: white; text-decoration: none;"> Paula Leandra <i class="bi bi-linkedin"></i> </a></p>
+</div>   
+    <div class="nav-footer-center">
+<p>2026 Tá, mas e a economia?</p>
+</div>
+    <div class="nav-footer-right">
+<p><a class="rodape-powered" href="https://rubrion.ai" target="_blank" rel="noopener"> <span>Powered by</span> <img src="../imagens/logo_rubrion.svg" alt="Rubrion"> </a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

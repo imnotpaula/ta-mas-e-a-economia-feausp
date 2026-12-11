@@ -109,5 +109,5 @@ INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). IPCA vai a 0,62% em dez
 ::: botoes-fim-de-pagina
 [Voltar para a Newsletter](indexNe.qmd){.btn-voltar}
 
-[Ler o próximo texto](Estilo17.qmd){.btn-proximo}
+[Ler o próximo texto](Estilo21.qmd){.btn-proximo}
 :::

@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Raphaela Minhoto Cunha, 4° semestre de Finanças e Negócios, e Benedito Moreno Nogueira Junior, 2° semestre de Economia">
+<meta name="dcterms.date" content="2026-11-12">
+<meta name="description" content="Novo pacote amplia instrumentos para controlar despesas e receitas, mas reacende o debate sobre dívida pública, juros e espaço para financiar políticas públicas.">
+
+<title>Ajuste fiscal: o preço de colocar as contas em ordem. – Tá, mas e a economia?</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../imagens/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-b3f98db2747928e511f9cf106ca999ab.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-VT21GYZ4R3"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-VT21GYZ4R3', { 'anonymize_ip': true});
+</script>
+<script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@graph": [
+
+    {
+
+      "@type": "Organization",
+
+      "@id": "https://tamaseaeconomia.github.io/#organizacao",
+
+      "name": "Tá, mas e a economia?",
+
+      "url": "https://tamaseaeconomia.github.io/",
+
+      "logo": "https://tamaseaeconomia.github.io/imagens/logo_wordmark.png",
+
+      "description": "Newsletter feita por estudantes de Economia da FEA-RP/USP sobre macroeconomia, mercados e política econômica, com rigor técnico e linguagem acessível.",
+
+      "parentOrganization": {
+
+        "@type": "CollegeOrUniversity",
+
+        "name": "Faculdade de Economia, Administração e Contabilidade de Ribeirão Preto (FEA-RP/USP)",
+
+        "url": "https://www.fearp.usp.br/"
+
+      },
+
+      "sameAs": [
+
+        "https://www.instagram.com/tamaseaeconomia",
+
+        "https://www.linkedin.com/in/t%C3%A1-mas-e-a-economia-aex-fearp-0a6837394/"
+
+      ]
+
+    },
+
+    {
+
+      "@type": "WebSite",
+
+      "@id": "https://tamaseaeconomia.github.io/#site",
+
+      "name": "Tá, mas e a economia?",
+
+      "url": "https://tamaseaeconomia.github.io/",
+
+      "inLanguage": "pt-BR",
+
+      "publisher": { "@id": "https://tamaseaeconomia.github.io/#organizacao" }
+
+    }
+
+  ]
+
+}
+
+</script>
+
+
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="news-custom.css">
+<meta property="og:title" content="Ajuste fiscal: o preço de colocar as contas em ordem. – Tá, mas e a economia?">
+<meta property="og:description" content="Novo pacote amplia instrumentos para controlar despesas e receitas, mas reacende o debate sobre dívida pública, juros e espaço para financiar políticas públicas.">
+<meta property="og:image" content="https://tamaseaeconomia.github.io/Newsletter/images/fotoestilo24.png">
+<meta property="og:site_name" content="Tá, mas e a economia?">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image:height" content="581">
+<meta property="og:image:width" content="1002">
+<meta name="twitter:title" content="Ajuste fiscal: o preço de colocar as contas em ordem. – Tá, mas e a economia?">
+<meta name="twitter:description" content="Novo pacote amplia instrumentos para controlar despesas e receitas, mas reacende o debate sobre dívida pública, juros e espaço para financiar políticas públicas.">
+<meta name="twitter:image" content="https://tamaseaeconomia.github.io/Newsletter/images/fotoestilo24.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../imagens/logo_wordmark.png" alt="" class="navbar-logo light-content">
+    <img src="../imagens/logo_wordmark.png" alt="" class="navbar-logo dark-content">
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../Newsletter/indexNe.html"> 
+<span class="menu-text">Newsletter</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sobre.html"> 
+<span class="menu-text">Quem somos?</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../email.html"> 
+<span class="menu-text">Receba no email</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.instagram.com/tamaseaeconomia"> <i class="bi bi-instagram" role="img" aria-label="Instagram">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/t%C3%A1-mas-e-a-economia-aex-fearp-0a6837394/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Ajuste fiscal: o preço de colocar as contas em ordem.</h1>
+</div>
+
+<div>
+  <div class="description">
+    Novo pacote amplia instrumentos para controlar despesas e receitas, mas reacende o debate sobre dívida pública, juros e espaço para financiar políticas públicas.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Autor</div>
+    <div class="quarto-title-meta-contents">
+             <p>Raphaela Minhoto Cunha, 4° semestre de Finanças e Negócios, e Benedito Moreno Nogueira Junior, 2° semestre de Economia </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Data de Publicação</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">11/12/2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Como o governo consegue pagar suas contas sem comprometer os serviços que oferece à população? A pergunta está no centro do debate sobre o ajuste fiscal brasileiro. De um lado, o país precisa financiar saúde, educação, previdência, assistência e investimentos. De outro, o crescimento da dívida e o custo dos juros pressionam o orçamento e levantam dúvidas sobre a capacidade de manter essa trajetória no longo prazo.</p>
+<p>A discussão ganhou um novo capítulo em 24 de novembro de 2026, quando o presidente Luiz Inácio Lula da Silva sancionou, sem vetos, a Lei Complementar nº 239. A norma criou instrumentos para ampliar o controle sobre despesas e benefícios tributários, com expectativa de melhorar o resultado das contas públicas em 2027. Segundo estimativas apresentadas durante a tramitação, o pacote pode gerar um efeito fiscal de R$ 45,1 bilhões a R$ 56,1 bilhões naquele ano. A estimativa, porém, não significa que esse valor já esteja economizado, uma vez que o resultado dependerá da implementação das medidas e do comportamento da economia.</p>
+<p>Mais do que uma disputa sobre cortar ou não cortar gastos, o ajuste fiscal envolve escolhas sobre como o Estado arrecada, onde gasta e quais compromissos consegue sustentar. Para entender o que está em jogo, é preciso olhar tanto para os números quanto para os efeitos dessas decisões.</p>
+<section id="o-tamanho-do-desafio" class="level2">
+<h2 class="anchored" data-anchor-id="o-tamanho-do-desafio">O tamanho do desafio</h2>
+<p>Os dados mais recentes do Banco Central ajudam a dimensionar a pressão sobre as contas públicas. Em outubro de 2026, a dívida bruta do governo geral chegou a 83,7% do Produto Interno Bruto (PIB), o equivalente a R$ 11,3 trilhões. No mesmo mês, os juros nominais do setor público somaram R$ 125 bilhões. Segundo dados do Banco Central do Brasil, os juros nominais acumulados entre novembro de 2025 e outubro de 2026 alcançaram R$ 1,216 trilhão, o equivalente a 9,03% do PIB.</p>
+<div class="caixinha-lateral-esq">
+<p><strong>“Tá, mas e a economia?” — O que é dívida bruta?</strong> É o total das obrigações financeiras do governo federal, dos estados e dos municípios, incluindo empréstimos e títulos públicos. Geralmente, é expressa como porcentagem do PIB, permitindo comparar o endividamento com o tamanho da economia. Quanto maior essa proporção, maior o peso da dívida em relação à capacidade de geração de renda do país.</p>
+</div>
+<div class="quarto-figure quarto-figure-center" style="margin: 20px 0;">
+<figure class="figure">
+<p><img src="images/fotoestilo24.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Dívida bruta do governo geral</figcaption>
+</figure>
+</div>
+<div class="caixinha-lateral-dir">
+<p><strong>“Tá, mas e a economia?” — O que é resultado primário?</strong> É a diferença entre o que o governo arrecada e o que gasta com serviços, benefícios, salários e investimentos, sem contar os juros da dívida. Quando arrecada mais do que gasta, há superávit primário; quando gasta mais, há déficit primário.</p>
+</div>
+<p>Em outubro, o setor público registrou superávit primário de R$ 49,1 bilhões, mas, no acumulado de doze meses, ainda apresentava déficit de R$ 53,5 bilhões. Com o pagamento dos juros, esse déficit chegou a R$ 1,269 trilhão, equivalente a 9,43% do PIB. Isso ajuda a explicar por que controlar os gastos é apenas parte do desafio: o custo dos juros e o ritmo de crescimento da economia também influenciam a trajetória da dívida pública.</p>
+</section>
+<section id="como-funciona-o-arcabouço-e-o-que-a-nova-lei-muda" class="level2">
+<h2 class="anchored" data-anchor-id="como-funciona-o-arcabouço-e-o-que-a-nova-lei-muda">Como funciona o arcabouço e o que a nova lei muda</h2>
+<p>Desde 2023, o principal conjunto de regras que orienta o quanto as despesas públicas podem crescer e qual resultado o governo deve buscar nas contas é o chamado arcabouço fiscal, instituído pela Lei Complementar nº 200. Ele substituiu o antigo teto de gastos e combinou metas fiscais com limites para o crescimento das despesas. Em linhas gerais, os gastos podem crescer acima da inflação, mas dentro de uma faixa que também considera o desempenho das receitas. Essas regras se articulam com duas leis fundamentais para o planejamento do orçamento público: a Lei de Diretrizes Orçamentárias (LDO) e a Lei Orçamentária Anual (LOA). A LDO é elaborada primeiro e estabelece as prioridades do governo, as metas fiscais e as orientações para a elaboração do orçamento. Já a LOA transforma essas diretrizes em números, estimando quanto o governo deverá arrecadar e definindo como os recursos serão distribuídos entre as diferentes despesas e políticas públicas. Assim, enquanto o arcabouço estabelece os limites fiscais, a LDO orienta o planejamento e a LOA detalha onde o dinheiro será aplicado. A Lei Complementar nº 239/2026 altera regras do arcabouço fiscal e amplia os instrumentos disponíveis para controlar as contas públicas. A partir de 2027, nos exercícios em que forem adotadas medidas adicionais de contenção, o limite de crescimento real das despesas poderá ser reduzido de 2,5% para 2% ao ano. Posteriormente, o governo apresentou uma proposta de alteração constitucional que prevê reduzir esse limite para menos de 1,8% em determinadas condições relacionadas ao aumento da dívida pública.</p>
+<p>A lei também permite que o governo bloqueie despesas para buscar o centro da meta fiscal, mesmo quando as projeções ainda estiverem dentro da faixa de tolerância. Além das despesas discricionárias — aquelas sobre as quais o governo tem maior margem de decisão —, algumas despesas obrigatórias também poderão ser alcançadas por medidas de contenção, respeitadas as exceções previstas na legislação.</p>
+<p>Outra frente é a redução de benefícios tributários. A nova regra prevê um corte linear adicional de 10% em benefícios fiscais, somado a uma redução anterior também de 10%, com exceções e condições definidas na lei. Na prática, o governo reduz parte dos incentivos concedidos a empresas e setores e espera ampliar a arrecadação.</p>
+<div class="caixinha-lateral-esq">
+<p><strong>“Tá, mas e a economia?” — O que são benefícios tributários?</strong></p>
+<p>São vantagens concedidas pelo poder público que reduzem o imposto que uma empresa ou atividade teria de pagar. Podem assumir a forma de isenções, alíquotas menores ou créditos tributários. O governo abre mão de arrecadar parte do imposto para estimular determinadas atividades ou setores.</p>
+</div>
+<p>A lei recém-sancionada também amplia as ferramentas para perseguir a meta, mas não elimina a necessidade de acompanhar sua execução.</p>
+</section>
+<section id="o-dilema-entre-austeridade-fiscal-e-crescimento" class="level2">
+<h2 class="anchored" data-anchor-id="o-dilema-entre-austeridade-fiscal-e-crescimento">O dilema entre austeridade fiscal e crescimento</h2>
+<p>O debate sobre o ajuste fiscal está longe de reunir uma única interpretação. Economistas que defendem maior contenção das despesas argumentam que déficits persistentes e uma dívida crescente elevam a percepção de risco, encarecem o financiamento do governo e podem manter os juros em patamar alto. Para essa visão, controlar o crescimento dos gastos e rever despesas obrigatórias é necessário para dar previsibilidade às contas públicas. Outra corrente destaca que cortes mal planejados podem reduzir investimentos, enfraquecer serviços públicos e desacelerar a atividade econômica. Se o governo diminui despesas que sustentam renda, emprego e produção, a arrecadação também pode perder força. Esses economistas ressaltam ainda que os juros nominais têm peso expressivo na dívida e que a discussão fiscal não deveria se limitar às despesas primárias. As duas perspectivas apontam para problemas reais, mas divergem sobre o peso de cada causa e sobre a melhor resposta. O desafio é avaliar não apenas o tamanho do ajuste, mas sua composição: quais despesas são revistas, quais receitas são ampliadas, quais investimentos são preservados e como essas escolhas afetam o crescimento.</p>
+</section>
+<section id="quem-sente-os-efeitos" class="level2">
+<h2 class="anchored" data-anchor-id="quem-sente-os-efeitos">Quem sente os efeitos?</h2>
+<p>As consequências do ajuste não ficam restritas aos números do Ministério da Fazenda. Empresas que dependem de incentivos tributários podem ter custos maiores; estados e municípios terão de lidar com a redução de parte das transferências; e órgãos federais podem enfrentar bloqueios em despesas de custeio e investimento. Isso não significa que a nova lei determine cortes automáticos em saúde, educação ou previdência. A legislação preserva despesas protegidas e estabelece exceções. Ainda assim, quando o orçamento fica mais apertado, decisões sobre o que será executado primeiro ganham importância. A disputa passa a ser também sobre prioridades: quais políticas devem ser protegidas, quais programas precisam ser avaliados e onde o gasto público produz melhores resultados. É por isso que equilíbrio fiscal e qualidade do gasto não são sinônimos. Uma conta pode melhorar no curto prazo sem que os serviços prestados à população se tornem mais eficientes. Da mesma forma, um investimento público bem planejado pode elevar a capacidade produtiva e gerar benefícios que aparecem ao longo de vários anos.</p>
+</section>
+<section id="o-desafio-de-transformar-metas-em-resultados" class="level2">
+<h2 class="anchored" data-anchor-id="o-desafio-de-transformar-metas-em-resultados">O desafio de transformar metas em resultados</h2>
+<p>A sanção da Lei Complementar nº 239 encerra uma etapa legislativa, mas não resolve o desafio fiscal. O próximo passo será observar se as medidas produzem a arrecadação e a contenção esperadas, se a meta será cumprida e como a dívida se comportará. Também será necessário acompanhar os bloqueios orçamentários e seus efeitos sobre investimentos e serviços. No fim, a pergunta que abriu esta discussão continua sem resposta simples: como financiar as responsabilidades do Estado sem comprometer a sustentabilidade das contas públicas nem a capacidade de promover desenvolvimento? O ajuste fiscal aqui apresentado, com as informações disponíveis até a data de lançamento, é parte dessa resposta, mas seu sucesso dependerá menos do anúncio de uma economia bilionária e mais da qualidade das escolhas feitas ao longo do tempo.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Dica</span>ODS 16 — Direcionamento Sustentável
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>O debate sobre ajuste fiscal se relaciona à ODS 16, que busca instituições eficazes, transparentes e responsáveis. A meta 16.6 propõe desenvolver instituições eficazes, responsáveis e transparentes em todos os níveis. Orçamentos compreensíveis, metas verificáveis e prestação de contas permitem que a sociedade acompanhe como os recursos públicos são arrecadados e utilizados. A relação com a ODS não significa defender cortes ou aumentos de gastos em si, mas reforçar a importância de decisões transparentes e de instituições capazes de prestar contas.</p>
+</div>
+</div>
+<p><strong>Transparência em Uso de IA:</strong> Ferramentas: ChatGPT (OpenAI). Uso: apoio na pesquisa e verificação de informações.Os autores revisaram integralmente o material e assumem total responsabilidade pela versão final.</p>
+<p><strong>Para saber mais:</strong></p>
+<p>BANCO CENTRAL DO BRASIL. Estatísticas fiscais: nota para a imprensa – 30 de novembro de 2026. Brasília, DF: Banco Central do Brasil, 2026. Disponível em: <a href="https://www.bcb.gov.br/estatisticas/estatisticasfiscais." class="uri">https://www.bcb.gov.br/estatisticas/estatisticasfiscais.</a> Acesso em: 3 dez. 2026.</p>
+<p>BRASIL. Lei Complementar nº 239, de 24 de novembro de 2026. Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e outras normas, para conferir ao Poder Executivo federal novos instrumentos de gestão. Brasília, DF: Presidência da República, 2026. Disponível em: <a href="https://legis.senado.gov.br/norma/44462499." class="uri">https://legis.senado.gov.br/norma/44462499.</a> Acesso em: 3 dez. 2026.</p>
+<p>AGÊNCIA BRASIL. Entenda o pacote fiscal que prevê ajuste de até R$ 56 bilhões. Brasília, DF, 24 nov. 2026. Disponível em: <a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-o-pacote-fiscal-que-preve-ajuste-de-ate-r-56-bilhoes." class="uri">https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-o-pacote-fiscal-que-preve-ajuste-de-ate-r-56-bilhoes.</a> Acesso em: 3 dez. 2026.</p>
+<p>BRASIL. Ministério da Fazenda. Governo Federal apresenta Projeto de Orçamento de 2027 com previsão de superávit primário de R$ 18,6 bilhões. Brasília, DF, 1 set. 2026. Atualizado em: 26 out. 2026. Disponível em: <a href="https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/governo-federal-apresenta-projeto-de-orcamento-de-2027-com-previsao-de-superavit-primario-de-r-18-6-bilhoes." class="uri">https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/governo-federal-apresenta-projeto-de-orcamento-de-2027-com-previsao-de-superavit-primario-de-r-18-6-bilhoes.</a> Acesso em: 4 dez. 2026.</p>
+<p>INSTITUIÇÃO FISCAL INDEPENDENTE. Relatório de Acompanhamento Fiscal – novembro de 2026. Brasília, DF: Senado Federal, 2026. Disponível em: <a href="https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2026/novembro." class="uri">https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2026/novembro.</a> Acesso em: 4 dez. 2026.</p>
+<p>NAÇÕES UNIDAS NO BRASIL. Objetivo de Desenvolvimento Sustentável 16: Paz, Justiça e Instituições Eficazes. Disponível em: <a href="https://brasil.un.org/pt-br/sdgs/16." class="uri">https://brasil.un.org/pt-br/sdgs/16.</a> Acesso em: 4 dez. 2026.</p>
+<p>AGÊNCIA BRASIL. Economistas criticam usar corte de gastos para conter dívida pública. Brasília, DF, 29 out. 2026. Disponível em: <a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/economistas-criticam-usar-corte-de-gastos-para-conter-divida-publica." class="uri">https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/economistas-criticam-usar-corte-de-gastos-para-conter-divida-publica.</a> Acesso em: 4 dez. 2026.</p>
+<p>BRASIL. Ministério da Fazenda. Nova etapa de plano fiscal equilibra contas e amplia investimentos sem cortar direitos. Brasília, DF, 7 dez. 2026. Disponível em: <a href="https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos." class="uri">https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos.</a> Acesso em: 9 dez. 2026.</p>
+<div class="botoes-fim-de-pagina">
+<p><a href="../Newsletter/indexNe.html" class="btn-voltar">Voltar para a Newsletter</a></p>
+<p><a href="../Newsletter/Estilo21.html" class="btn-proximo">Ler o próximo texto</a></p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/tamaseaeconomia\.github\.io\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Site desenvolvido por <a href="https://www.linkedin.com/in/paula-oliveira-431271220/" style="color: white; text-decoration: none;"> Paula Leandra <i class="bi bi-linkedin"></i> </a></p>
+</div>   
+    <div class="nav-footer-center">
+<p>2026 Tá, mas e a economia?</p>
+</div>
+    <div class="nav-footer-right">
+<p><a class="rodape-powered" href="https://rubrion.ai" target="_blank" rel="noopener"> <span>Powered by</span> <img src="../imagens/logo_rubrion.svg" alt="Rubrion"> </a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

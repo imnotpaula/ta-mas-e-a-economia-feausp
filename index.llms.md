@@ -10,17 +10,17 @@ Todo mundo fala de juros, câmbio e inflação. Tá, mas e a economia?
 
 Uma newsletter feita por estudantes de Economia da FEA-RP/USP: macroeconomia, mercados e política econômica traduzidos para o dia a dia, com rigor técnico e linguagem acessível.
 
-[Ler a sexta edição](Newsletter/indexNe.llms.md) [Receba no e-mail](email.llms.md)
+[Ler a sétima edição](Newsletter/indexNe.llms.md) [Receba no e-mail](email.llms.md)
 
 ## Últimos artigos
 
-Sexta edição · Novembro de 2026
+Sétima edição · Dezembro de 2026
 
 ‹
 
 ›
 
-[Sexta edição Recorde nas exportações, restrições nos destinos: o paradoxo da proteína animal brasileira China, União Europeia e Estados Unidos intensificam suas barreiras comerciais. Como as medidas protecionistas afetam as exportações de proteína animal brasileira e o mercado interno? Luiz Henrique e Patricia · Novembro de 2026](Newsletter/Estilo17.llms.md) [Sexta edição Enron: quando a auditoria deixa de ser sinala Em dezembro, a falência da Enron completa 25 anos. O caso, que passou até por uma usina em Cuiabá, mostra o que acontece quando o auditor também vende consultoria e o mercado deixa de acreditar nos balanços. Benedito e Raphaela · Novembro de 2026](Newsletter/Estilo18.llms.md) [Sexta edição A inteligência artificial vai roubar nossos empregos? O que a Economia tem a dizer Entre a promessa de ganhos de produtividade e o risco de ampliar desigualdades, o futuro do trabalho depende de como a tecnologia será utilizada — e de quais oportunidades surgirão no caminho. Luiz Gustavo e João Pedro · Novembro de 2026](Newsletter/Estilo19.llms.md) [Sexta edição A inflação caiu. Por que o supermercado continua caro? Uma queda no índice nem sempre se manifesta com a mesma intensidade no carrinho de compras. Entenda como os números afetam o seu bolso. Ana Clara e Marcela · Novembro de 2026](Newsletter/Estilo20.llms.md)
+[Sétima edição Ajuste fiscal: o preço de colocar as contas em ordem. Novo pacote amplia instrumentos para controlar despesas e receitas, mas reacende o debate sobre dívida pública, juros e espaço para financiar políticas públicas. Benedito e Raphaela · Dezembro de 2026](Newsletter/Estilo24.llms.md) [Sétima edição Quem é o responsável pela baixa produtividade brasileira? O brasileiro trabalha mais horas que os americanos e alemães, mas a produtividade depende de fatores estruturais, e não da jornada trabalhista. Luiz Henrique e Patricia · Dezembro de 2026](Newsletter/Estilo23.llms.md) [Sétima edição Por que não dá para escolher o serviço de água e esgoto? Privatizada ou não, a Sabesp continua sendo a única opção na torneira de milhões de paulistas, e é a regulação que decide se esse monopólio trabalha a favor do consumidor. Luiz Gustavo e João Pedro · Dezembro de 2026](Newsletter/Estilo22.llms.md) [Sétima edição Assinaturas esquecidas: o custo para cancelar uma subscrição A renovação automática mantém despesas no orçamento. O tempo e o esforço para cancelar ajudam a explicar por que algumas cobranças persistem. Ana Clara e Marcela · Dezembro de 2026](Newsletter/Estilo21.llms.md)
 
 [Veja todas as edições →](Newsletter/indexNe.llms.md)
 
