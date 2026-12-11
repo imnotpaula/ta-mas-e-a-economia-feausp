@@ -1,113 +1,105 @@
 ---
-title: "A inflação caiu. Por que o supermercado continua caro?"
+title: "Ajuste fiscal: o preço de colocar as contas em ordem."
 author:
-  - Ana Clara Bortolon, 4º semestre de Finanças e Negócios, e Marcela Marques, 6º semestre de Finanças e Negócios
-date: 2026-11-11
-description: Uma queda no índice nem sempre se manifesta com a mesma intensidade no carrinho de compras. Entenda como os números afetam o seu bolso.
+  - Raphaela Minhoto Cunha, 4° semestre de Finanças e Negócios, e Benedito Moreno Nogueira Junior, 2° semestre de Economia
+date: 2026-12-11
+description: Novo pacote amplia instrumentos para controlar despesas e receitas, mas reacende o debate sobre dívida pública, juros e espaço para financiar políticas públicas.
 format:
   html:
     toc: false
     css: news-custom.css
 ---
 
-O consumidor chega ao supermercado, compra os mesmos produtos e a conta final continua alta, pesando no orçamento. No noticiário, porém, o resultado do IPCA (Índice Nacional de Preços ao Consumidor Amplo) de agosto de 2026 era negativo. A pergunta que surge é: “Se os preços caíram, por que a compra do mês continua cara?”. Para entender essa diferença, precisamos olhar para o que caiu, para as altas anteriores e para o que cada família consome.
+Como o governo consegue pagar suas contas sem comprometer os serviços que oferece à população? A pergunta está no centro do debate sobre o ajuste fiscal brasileiro. De um lado, o país precisa financiar saúde, educação, previdência, assistência e investimentos. De outro, o crescimento da dívida e o custo dos juros pressionam o orçamento e levantam dúvidas sobre a capacidade de manter essa trajetória no longo prazo.
 
-A queda registrada em agosto veio, em boa parte, de um desconto temporário na conta de luz, associado ao bônus de Itaipu. O efeito desse desconto ficou concentrado naquele mês, e o IPCA voltou a subir em setembro. No entanto, uma queda pontual não é suficiente para compensar a alta acumulada ao longo dos anos. Para entender por que “inflação controlada” e “vida mais barata” não são a mesma coisa, é preciso separar três conceitos que costumam ser confundidos: nível de preços, inflação e deflação.
+A discussão ganhou um novo capítulo em 24 de novembro de 2026, quando o presidente Luiz Inácio Lula da Silva sancionou, sem vetos, a Lei Complementar nº 239. A norma criou instrumentos para ampliar o controle sobre despesas e benefícios tributários, com expectativa de melhorar o resultado das contas públicas em 2027. Segundo estimativas apresentadas durante a tramitação, o pacote pode gerar um efeito fiscal de R\$ 45,1 bilhões a R$ 56,1 bilhões naquele ano. A estimativa, porém, não significa que esse valor já esteja economizado, uma vez que o resultado dependerá da implementação das medidas e do comportamento da economia.
 
-## Diferenciando conceitos
+Mais do que uma disputa sobre cortar ou não cortar gastos, o ajuste fiscal envolve escolhas sobre como o Estado arrecada, onde gasta e quais compromissos consegue sustentar. Para entender o que está em jogo, é preciso olhar tanto para os números quanto para os efeitos dessas decisões.
 
-O nível de preços é o custo médio de uma cesta de consumo em determinado momento: quanto custa, hoje, manter o padrão de vida de uma família típica. A inflação é o aumento do nível geral de preços, que reduz o poder de compra do dinheiro. Quando o IBGE informou que a inflação acumulada em 12 meses havia sido de 4,22%, isso significava que a cesta estava, em média, 4,22% mais cara do que um ano antes. Já a deflação é o oposto da inflação: uma queda no nível geral de preços. Foi o caso de agosto de 2026, quando esse nível caiu 0,32%.
 
-Quando a inflação cai de 10% para 4% ao ano, o ritmo de aumento dos preços diminui, mas eles continuam subindo. Esse movimento tem um nome técnico: desinflação. Foi o que ocorreu no Brasil nos anos seguintes ao pico de inflação registrado após a pandemia: a inflação recuou, mas os preços seguiram em alta. Para que o nível geral de preços diminua, é preciso haver deflação. Mesmo assim, um mês de deflação depois de anos de alta não faz com que os preços retornem ao patamar anterior.
+## O tamanho do desafio
 
-## A conta que se acumula
-
-O ponto central é que a inflação se acumula. Cada ano de alta parte do nível de preços deixado pelo ano anterior. Por isso, os percentuais não são simplesmente somados: eles se acumulam sobre valores que também mudam. Para ilustrar, imagine que uma compra que custava R\$ 100,00 em janeiro 2020 e que hoje custa R\$ 143,00. Nesse cenário hipotético, os preços aumentaram 43%, enquanto o poder de compra da mesma quantia em dinheiro diminuiu aproximadamente 30%. Isso acontece porque os mesmos R\$ 100,00 agora compram apenas cerca de 70% da cesta original.
-
-![Inflação e Nível de preços](images/ana_marcela.png){width="100%" style="margin: 20px 0;"} Uma pequena queda mensal dificilmente compensaria esse aumento acumulado. Se a compra de R\$ 143,48 ficasse 0,32% mais barata, passaria a custar aproximadamente R\$ 143,02. O consumidor teria algum alívio, mas continuaria pagando muito mais do que antes.
-
-Por isso, a inflação na meta não devolve o que foi perdido, apenas indica que o ritmo de aumento dos preços está alinhado ao objetivo estabelecido.
+Os dados mais recentes do Banco Central ajudam a dimensionar a pressão sobre as contas públicas. Em outubro de 2026, a dívida bruta do governo geral chegou a 83,7% do Produto Interno Bruto (PIB), o equivalente a R\$ 11,3 trilhões. No mesmo mês, os juros nominais do setor público somaram R\$ 125 bilhões. Segundo dados do Banco Central do Brasil, os juros nominais acumulados entre novembro de 2025 e outubro de 2026 alcançaram R\$ 1,216 trilhão, o equivalente a 9,03% do PIB.
 
 ::: caixinha-lateral-esq
-**“Tá, mas e a economia?” — Meta de Inflação**
-
-A meta de inflação é fixada pelo Conselho Monetário Nacional e perseguida pelo Banco Central por meio da política monetária. Desde 2025, corresponde a 3% para o IPCA acumulado em 12 meses, apurado mensalmente, com intervalo de tolerância de 1,5% a 4,5%. Uma inflação próxima da meta ajuda a dar previsibilidade às decisões econômicas e financeiras.
+**“Tá, mas e a economia?” — O que é dívida bruta?**
+É o total das obrigações financeiras do governo federal, dos estados e dos municípios, incluindo empréstimos e títulos públicos. Geralmente, é expressa como porcentagem do PIB, permitindo comparar o endividamento com o tamanho da economia. Quanto maior essa proporção, maior o peso da dívida em relação à capacidade de geração de renda do país.
 :::
 
-Para saber se o salário permite comprar mais ou menos, é preciso observar sua evolução em relação aos preços. Se ele sobe menos que o custo da cesta consumida, a família perde poder de compra, mesmo com a inflação dentro da meta.
+
+![Dívida bruta do governo geral](images/fotoestilo24.png){width="100%" style="margin: 20px 0;"} 
 
 ::: caixinha-lateral-dir
-**“Tá, mas e a economia?” — Salário Real**
-
-O salário nominal é o valor recebido em dinheiro. O salário real representa o que esse dinheiro permite comprar, considerando os preços vigentes. Se o salário aumenta 5%, mas os preços da cesta consumida sobem 6%, o reajuste não é suficiente para preservar o poder de compra. O valor recebido cresceu, mas permite comprar menos do que antes.
+**“Tá, mas e a economia?” —  O que é resultado primário?**
+É a diferença entre o que o governo arrecada e o que gasta com serviços, benefícios, salários e investimentos, sem contar os juros da dívida. Quando arrecada mais do que gasta, há superávit primário; quando gasta mais, há déficit primário.
 :::
 
-## O que o IPCA representa?
+Em outubro, o setor público registrou superávit primário de R\$ 49,1 bilhões, mas, no acumulado de doze meses, ainda apresentava déficit de R\$ 53,5 bilhões. Com o pagamento dos juros, esse déficit chegou a R$ 1,269 trilhão, equivalente a 9,43% do PIB. Isso ajuda a explicar por que controlar os gastos é apenas parte do desafio: o custo dos juros e o ritmo de crescimento da economia também influenciam a trajetória da dívida pública.
 
-O IPCA acompanha os preços de uma cesta média de produtos e serviços consumidos por famílias com renda de 1 a 40 salários mínimos, nas áreas urbanas abrangidas pela pesquisa. Cada item tem um peso proporcional à parcela que ocupa no orçamento dessas famílias médias. A composição tem como base a Pesquisa de Orçamentos Familiares (POF), que identifica como elas distribuem seus gastos. Entre as revisões dessa estrutura, os pesos percentuais são atualizados mensalmente conforme a evolução dos preços.
+## Como funciona o arcabouço e o que a nova lei muda
 
-Essa cesta inclui alimentação, habitação, transportes, saúde, educação e outras despesas. Por isso, uma queda no índice geral não demonstra que todos os produtos da cesta ficaram mais baratos, isso porque uma redução na conta de luz pode compensar aumentos em outras despesas e puxar o resultado para baixo.
+Desde 2023, o principal conjunto de regras que orienta o quanto as despesas públicas podem crescer e qual resultado o governo deve buscar nas contas é o chamado arcabouço fiscal, instituído pela Lei Complementar nº 200. Ele substituiu o antigo teto de gastos e combinou metas fiscais com limites para o crescimento das despesas. Em linhas gerais, os gastos podem crescer acima da inflação, mas dentro de uma faixa que também considera o desempenho das receitas.
+Essas regras se articulam com duas leis fundamentais para o planejamento do orçamento público: a Lei de Diretrizes Orçamentárias (LDO) e a Lei Orçamentária Anual (LOA). A LDO é elaborada primeiro e estabelece as prioridades do governo, as metas fiscais e as orientações para a elaboração do orçamento. Já a LOA transforma essas diretrizes em números, estimando quanto o governo deverá arrecadar e definindo como os recursos serão distribuídos entre as diferentes despesas e políticas públicas. Assim, enquanto o arcabouço estabelece os limites fiscais, a LDO orienta o planejamento e a LOA detalha onde o dinheiro será aplicado.
+A Lei Complementar nº 239/2026 altera regras do arcabouço fiscal e amplia os instrumentos disponíveis para controlar as contas públicas. A partir de 2027, nos exercícios em que forem adotadas medidas adicionais de contenção, o limite de crescimento real das despesas poderá ser reduzido de 2,5% para 2% ao ano. Posteriormente, o governo apresentou uma proposta de alteração constitucional que prevê reduzir esse limite para menos de 1,8% em determinadas condições relacionadas ao aumento da dívida pública. 
 
-Quem gasta boa parte do orçamento com comida, por exemplo, sente mais as altas dos alimentos, que nos últimos anos subiram acima do índice geral. Em 2020, a alimentação no domicílio subiu cerca de 18%, quatro vezes a variação do índice geral.
+A lei também permite que o governo bloqueie despesas para buscar o centro da meta fiscal, mesmo quando as projeções ainda estiverem dentro da faixa de tolerância. Além das despesas discricionárias — aquelas sobre as quais o governo tem maior margem de decisão —, algumas despesas obrigatórias também poderão ser alcançadas por medidas de contenção, respeitadas as exceções previstas na legislação.
 
-O IBGE também calcula outros índices para acompanhar diferentes perfis de consumo. O INPC, por exemplo, considera famílias com renda de 1 a 5 salários mínimos, cujo orçamento é mais concentrado em gastos com alimentação e transporte.
+Outra frente é a redução de benefícios tributários. A nova regra prevê um corte linear adicional de 10% em benefícios fiscais, somado a uma redução anterior também de 10%, com exceções e condições definidas na lei. Na prática, o governo reduz parte dos incentivos concedidos a empresas e setores e espera ampliar a arrecadação.
 
 ::: caixinha-lateral-esq
-**“Tá, mas e a economia?” — Como os pesos influenciam o IPCA?** Em uma cesta hipotética, alimentação pesa 40%, habitação 30% e transportes 30%. Se esses preços variarem, respectivamente, +1%, −2% e 0%, suas contribuições serão +0,40, −0,60 e zero ponto percentual. O índice da cesta será −0,20%: a queda da habitação supera a contribuição positiva da alimentação. Pesos e variações são hipotéticos.
+**“Tá, mas e a economia?” —  O que são benefícios tributários?**
+
+São vantagens concedidas pelo poder público que reduzem o imposto que uma empresa ou atividade teria de pagar. Podem assumir a forma de isenções, alíquotas menores ou créditos tributários. O governo abre mão de arrecadar parte do imposto para estimular determinadas atividades ou setores.
+
 :::
 
-Quem sente mais a diferença de preços?
+A lei recém-sancionada também amplia as ferramentas para perseguir a meta, mas não elimina a necessidade de acompanhar sua execução.
 
-O IPCA representa a inflação de uma cesta média, mas cada um distribui seus gastos conforme suas necessidades. Por isso, a inflação percebida pode ser diferente daquela divulgada pelo resultado oficial.
+## O dilema entre austeridade fiscal e crescimento
+O debate sobre o ajuste fiscal está longe de reunir uma única interpretação. Economistas que defendem maior contenção das despesas argumentam que déficits persistentes e uma dívida crescente elevam a percepção de risco, encarecem o financiamento do governo e podem manter os juros em patamar alto. Para essa visão, controlar o crescimento dos gastos e rever despesas obrigatórias é necessário para dar previsibilidade às contas públicas.
+Outra corrente destaca que cortes mal planejados podem reduzir investimentos, enfraquecer serviços públicos e desacelerar a atividade econômica. Se o governo diminui despesas que sustentam renda, emprego e produção, a arrecadação também pode perder força. Esses economistas ressaltam ainda que os juros nominais têm peso expressivo na dívida e que a discussão fiscal não deveria se limitar às despesas primárias.
+As duas perspectivas apontam para problemas reais, mas divergem sobre o peso de cada causa e sobre a melhor resposta. O desafio é avaliar não apenas o tamanho do ajuste, mas sua composição: quais despesas são revistas, quais receitas são ampliadas, quais investimentos são preservados e como essas escolhas afetam o crescimento.
 
-Em 2022, por exemplo, o IPCA subiu 5,79%, enquanto a alimentação no domicílio aumentou 13,23% e os transportes caíram 1,29%. O contraste ajuda a entender por que o resultado médio pode se distanciar da experiência de quem faz as compras do mês. A tabela aplica essas variações a cestas que custavam R\$ 100,00 no início de 2022. Cada linha acompanha exclusivamente o índice ou componente indicado:
+## Quem sente os efeitos?
 
-| Referência               | Variação em 2022 | Valor final da cesta |
-|:-------------------------|:----------------:|---------------------:|
-| IPCA geral               |      5,79%       |           R\$ 105,79 |
-| Alimentação no domicílio |      13,23%      |           R\$ 113,23 |
-| Transportes              |      −1,29%      |            R\$ 98,71 |
+As consequências do ajuste não ficam restritas aos números do Ministério da Fazenda. Empresas que dependem de incentivos tributários podem ter custos maiores; estados e municípios terão de lidar com a redução de parte das transferências; e órgãos federais podem enfrentar bloqueios em despesas de custeio e investimento.
+Isso não significa que a nova lei determine cortes automáticos em saúde, educação ou previdência. A legislação preserva despesas protegidas e estabelece exceções. Ainda assim, quando o orçamento fica mais apertado, decisões sobre o que será executado primeiro ganham importância. A disputa passa a ser também sobre prioridades: quais políticas devem ser protegidas, quais programas precisam ser avaliados e onde o gasto público produz melhores resultados.
+É por isso que equilíbrio fiscal e qualidade do gasto não são sinônimos. Uma conta pode melhorar no curto prazo sem que os serviços prestados à população se tornem mais eficientes. Da mesma forma, um investimento público bem planejado pode elevar a capacidade produtiva e gerar benefícios que aparecem ao longo de vários anos.
 
-Fonte: IBGE, IPCA de dezembro de 2022. Valores em reais simulados pela aplicação da variação anual sobre R\$ 100,00; não representam preços de cestas pesquisadas.
+## O desafio de transformar metas em resultados 
 
-Na prática, as famílias combinam produtos de diferentes grupos. Quem destina uma parcela maior do orçamento à alimentação no domicílio fica mais exposto às altas desse componente, mas sua inflação depende também dos demais gastos.
-
-## Então seria melhor que os preços caíssem?
-
-Diante disso, é natural imaginar que o ideal seria uma deflação prolongada, que trouxesse os preços de volta ao patamar antigo. A teoria econômica e a experiência histórica apontam o contrário. Quando os preços passam a cair de forma generalizada, consumidores e empresas tendem a adiar compras e investimentos à espera de preços ainda menores. Com isso, as vendas recuam, a produção e o emprego caem e a própria queda de preços pode se reforçar.
-
-Há ainda um obstáculo prático: muitos preços resistem a cair, mesmo quando as condições da economia mudam. Assim, tentar reverter toda a alta acumulada por meio de uma redução generalizada dos preços poderia exigir uma forte contração da atividade econômica, com desemprego e queda de renda. É por isso que os bancos centrais buscam uma inflação baixa, estável e positiva, em vez de tentar fazer os preços voltarem ao patamar antigo.
-
-::: caixinha-lateral-dir
-**“Tá, mas e a economia?” — Rigidez de preços** Rigidez nominal de preços é a demora dos preços em se ajustar às mudanças de custos e de demanda. Contratos, reajustes em datas fixas e custos de remarcação ajudam a explicar essa demora. Por isso, alguns preços mudam rapidamente, enquanto outros permanecem meses com o mesmo valor.
-:::
-
-O caminho para recuperar o poder de compra, portanto, passa principalmente pelo crescimento da renda acima da inflação, sustentado por ganhos de produtividade. Para quem faz as compras do mês, o alívio se torna mais perceptível quando o salário permite levar para casa mais produtos, sem comprometer uma parcela cada vez maior do orçamento.
+A sanção da Lei Complementar nº 239 encerra uma etapa legislativa, mas não resolve o desafio fiscal. O próximo passo será observar se as medidas produzem a arrecadação e a contenção esperadas, se a meta será cumprida e como a dívida se comportará. Também será necessário acompanhar os bloqueios orçamentários e seus efeitos sobre investimentos e serviços.
+No fim, a pergunta que abriu esta discussão continua sem resposta simples: como financiar as responsabilidades do Estado sem comprometer a sustentabilidade das contas públicas nem a capacidade de promover desenvolvimento? O ajuste fiscal aqui apresentado, com as informações disponíveis até a data de lançamento, é parte dessa resposta, mas seu sucesso dependerá menos do anúncio de uma economia bilionária e mais da qualidade das escolhas feitas ao longo do tempo.
 
 ::: callout-tip
-#### ODS 8 — Trabalho decente e crescimento econômico
+#### ODS 16 — Direcionamento Sustentável
 
-A discussão sobre como a inflação afeta o poder de compra e as condições de vida das famílias, podemos conectar o tema a ODS 8. Ao explicar por que uma queda pontual dos preços não compensa as altas acumuladas, a produção contribui para o debate sobre crescimento econômico inclusivo e bem-estar dos trabalhadores.
+O debate sobre ajuste fiscal se relaciona à ODS 16, que busca instituições eficazes, transparentes e responsáveis. A meta 16.6 propõe desenvolver instituições eficazes, responsáveis e transparentes em todos os níveis. Orçamentos compreensíveis, metas verificáveis e prestação de contas permitem que a sociedade acompanhe como os recursos públicos são arrecadados e utilizados. A relação com a ODS não significa defender cortes ou aumentos de gastos em si, mas reforçar a importância de decisões transparentes e de instituições capazes de prestar contas.
 :::
 
-**Transparência em Uso de IA:** Ferramentas: ChatGPT e Claude. Utilizados para revisão ortográfica e gramatical, suporte na estruturação do texto e geração de gráficos. As autoras foram responsáveis pela escrita e revisão integral do conteúdo apresentado.
+**Transparência em Uso de IA:** Ferramentas: ChatGPT (OpenAI). Uso: apoio na pesquisa e verificação de informações.Os autores revisaram integralmente o material e assumem total responsabilidade pela versão final.
 
 **Para saber mais:**
 
-INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). Índice Nacional de Preços ao Consumidor Amplo – IPCA. Rio de Janeiro: IBGE, 2026. Disponível em:<https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html>. Acesso em: out. 2026.
+BANCO CENTRAL DO BRASIL. Estatísticas fiscais: nota para a imprensa – 30 de novembro de 2026. Brasília, DF: Banco Central do Brasil, 2026. Disponível em: <https://www.bcb.gov.br/estatisticas/estatisticasfiscais.> Acesso em: 3 dez. 2026.
 
-INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). Índice Nacional de Preços ao Consumidor – INPC. Rio de Janeiro: IBGE, 2026. Disponível em:<https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9258-indice-nacional-de-precos-ao-consumidor.html> . Acesso em: out. 2026.
+BRASIL. Lei Complementar nº 239, de 24 de novembro de 2026. Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e outras normas, para conferir ao Poder Executivo federal novos instrumentos de gestão. Brasília, DF: Presidência da República, 2026. Disponível em: <https://legis.senado.gov.br/norma/44462499.> Acesso em: 3 dez. 2026.
 
-BANCO CENTRAL DO BRASIL. Metas para a inflação. Brasília: BCB, 2026. Disponível em: <https://www.bcb.gov.br/controleinflacao/metainflacao>. Acesso em: out. 2026.
+AGÊNCIA BRASIL. Entenda o pacote fiscal que prevê ajuste de até R$ 56 bilhões. Brasília, DF, 24 nov. 2026. Disponível em: <https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-o-pacote-fiscal-que-preve-ajuste-de-ate-r-56-bilhoes.> Acesso em: 3 dez. 2026.
 
-BANCO CENTRAL DO BRASIL. Relatório de Política Monetária. Brasília: BCB, 2026. Disponível em: <https://www.bcb.gov.br/publicacoes/rpm>. Acesso em: out. 2026.
+BRASIL. Ministério da Fazenda. Governo Federal apresenta Projeto de Orçamento de 2027 com previsão de superávit primário de R$ 18,6 bilhões. Brasília, DF, 1 set. 2026. Atualizado em: 26 out. 2026. Disponível em: <https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/governo-federal-apresenta-projeto-de-orcamento-de-2027-com-previsao-de-superavit-primario-de-r-18-6-bilhoes.> Acesso em: 4 dez. 2026.
 
-INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). IPCA: variação mensal, acumulada no ano e peso mensal, segundo o índice geral e os grupos de produtos e serviços – Brasil, agosto 2026. Rio de Janeiro: IBGE, 2026. Sistema IBGE de Recuperação Automática – SIDRA. Disponível em: \<<https://sidra.ibge.gov.br/home/ipca/brasil>. Acesso em: out. 2026.
+INSTITUIÇÃO FISCAL INDEPENDENTE. Relatório de Acompanhamento Fiscal – novembro de 2026. Brasília, DF: Senado Federal, 2026. Disponível em: <https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2026/novembro.> Acesso em: 4 dez. 2026.
 
-INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). IPCA vai a 0,62% em dezembro e fecha 2022 em 5,79%. Agência de Notícias IBGE, 10 jan. 2023. Disponível em: <https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/36047-ipca-vai-a-0-62-em-dezembro-e-fecha-2022-em-5-79>. Acesso em: nov. 2026.
+NAÇÕES UNIDAS NO BRASIL. Objetivo de Desenvolvimento Sustentável 16: Paz, Justiça e Instituições Eficazes. Disponível em: <https://brasil.un.org/pt-br/sdgs/16.> Acesso em: 4 dez. 2026.
+
+AGÊNCIA BRASIL. Economistas criticam usar corte de gastos para conter dívida pública. Brasília, DF, 29 out. 2026. Disponível em: <https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/economistas-criticam-usar-corte-de-gastos-para-conter-divida-publica.> Acesso em: 4 dez. 2026.
+
+BRASIL. Ministério da Fazenda. Nova etapa de plano fiscal equilibra contas e amplia investimentos sem cortar direitos. Brasília, DF, 7 dez. 2026. Disponível em: <https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos.> Acesso em: 9 dez. 2026.
+
 
 ::: botoes-fim-de-pagina
 [Voltar para a Newsletter](indexNe.qmd){.btn-voltar}
 
-[Ler o próximo texto](Estilo17.qmd){.btn-proximo}
+[Ler o próximo texto](Estilo21.qmd){.btn-proximo}
 :::
