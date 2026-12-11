@@ -5,7 +5,7 @@ format:
   html:
     page-layout: full
 listing:
- - id: setima-edicao
+  - id: setima-edicao
     contents:
       - "Estilo21.qmd"
       - "Estilo22.qmd"
@@ -60,6 +60,10 @@ listing:
       - "texto4.qmd"
     type: default
 ---
+
+::: {#setima-edicao}
+:::
+::::
 
 :::: {.edicao-container style="background-color: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 5px solid #1a365d; margin-bottom: 50px;"}
 ## Sétima Edição
