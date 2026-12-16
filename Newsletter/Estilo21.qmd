@@ -10,7 +10,7 @@ format:
     css: news-custom.css
 ---
 
-##O peso das cobranças recorrentes
+## O peso das cobranças recorrentes
 
 Uma fatura pode reunir a mensalidade da academia, um aplicativo de música e duas plataformas de vídeo. Uma das plataformas foi contratada para assistir a uma série que já terminou, mas a cobrança mensal continua. Enquanto o contrato permanece ativo, o pagamento se repete mesmo quando o uso muda. Essa é uma das questões centrais da chamada economia das assinaturas, modelo em que se paga periodicamente pelo acesso a um serviço por determinado período. Essa forma de cobrança traz conveniência, pois dispensa a decisão de comprar a cada uso. A escolha de contratar, porém, pode ter sido tomada em circunstâncias diferentes das atuais. Avaliar a renovação, portanto, exige responder a duas perguntas: qual é o benefício de continuar tendo acesso ao serviço e o que seria possível fazer com o dinheiro e o tempo dedicados a ele.
 
